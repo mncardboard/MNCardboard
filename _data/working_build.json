@@ -1,9 +1,9 @@
 {
   "version": "0.1.2",
-  "commit": "d690ab5",
-  "built": "2026-12-01",
-  "built_at": "2026-12-01T22:52:12+00:00",
-  "works_until": "2026-12-31",
+  "commit": "4edcf31",
+  "built": "2026-12-06",
+  "built_at": "2026-12-06T19:24:59+00:00",
+  "works_until": "2027-01-05",
   "days": 30,
   "downloads": [
     {
@@ -12,7 +12,7 @@
       "file": "MinnesotaCardboard-working-windows.zip",
       "url": "https://github.com/mncardboard/MNCardboard/releases/download/working/MinnesotaCardboard-working-windows.zip",
       "size": "7.4 MB",
-      "sha256": "e6b9cebaccca05c85162c412b9819ff54f569a5e6edfe497dcbd1ef086e31875",
+      "sha256": "88af7b0ce3d58f808d6b883ba210d744a7aef787800eb3221f89f7db6ae1fb92",
       "steps": [
         "Unzip it.",
         "Open the `bin` folder and run `mncb.exe`.",
@@ -24,8 +24,8 @@
       "needs": "A Mac with Apple silicon (M1 or newer).",
       "file": "MinnesotaCardboard-working-macos.tar.gz",
       "url": "https://github.com/mncardboard/MNCardboard/releases/download/working/MinnesotaCardboard-working-macos.tar.gz",
-      "size": "4.1 MB",
-      "sha256": "79a6a652d59cda34764aac456035d657b5ccf547c0182469ff96419005bf7531",
+      "size": "4.2 MB",
+      "sha256": "7f98d1fc6ef02b5c0b4be7fb803bd91b7aa19edf5e8a5b249211cd3167ef5b10",
       "steps": [
         "Double-click it to unpack it.",
         "Open Terminal in the folder it made and run `xattr -dr com.apple.quarantine . && ./bin/mncb`",
@@ -38,7 +38,7 @@
       "file": "MinnesotaCardboard-working-linux.tar.gz",
       "url": "https://github.com/mncardboard/MNCardboard/releases/download/working/MinnesotaCardboard-working-linux.tar.gz",
       "size": "17.4 MB",
-      "sha256": "ad15a663efa2ce1114b0da9c9f676642fd81311601671aea3dcad51a945fae0f",
+      "sha256": "c38cfc85869cfe914330ddd112a38eda62a78e8a78e7b5caf730762a4efac635",
       "steps": [
         "Unpack it with `tar xf`.",
         "Run `bin/mncb`."
@@ -50,7 +50,7 @@
       "file": "MinnesotaCardboard-working-android.apk",
       "url": "https://github.com/mncardboard/MNCardboard/releases/download/working/MinnesotaCardboard-working-android.apk",
       "size": "9.0 MB",
-      "sha256": "a189633b59390d4dcb2715cd2ca3bd779620067700e79c2f8761a180a4a2fe2f",
+      "sha256": "17a2df529f97ec22b5fa03c77620ff507a4b1455e2f6fc98aed314a82a1e525f",
       "steps": [
         "Download it on the phone (open this page there).",
         "Tap the download to open it. If Android asks, let your browser install unknown apps (*Settings*, turn on *Allow from this source*, go back).",
@@ -60,5 +60,5 @@
       ]
     }
   ],
-  "changes": "#### Added\n\n- Setups for where new cards go: Keep it simple, A binder for each set, Good\n  ones apart, Playing: 4 of each, Selling and Played ones apart. One click\n  makes their places and rules, then change them any way you like.\n- Rules can fit a card's language, condition, name and how many of it you\n  have already (4 sends what's past a playset somewhere else), and several\n  finishes at once.\n- A rule can leave a card where it is, and add a note to it (\"Trade\").\n- Sets, rarities, finishes, languages and conditions in a rule are picked\n  from the game's real ones (as many as you like), or typed.\n- Better pricing: price from the higher or lower of market and the lowest\n  listing, or TCGplayer's middle listing; ask under it (-0.05); a most;\n  foils and holos at a % of their own; LP, MP, HP and DMG copies at a %; never\n  under what you paid.\n- Cheap and pricey cards can have rules of their own (\"Under $1.00: $0.25\n  each\", \"$20.00 or more: 85%\").\n- **Price All** and **Reset to Rules** on the Sell page (Undo puts them back).\n- A rule for where new cards go can price them too (85%, or 4.99).\n- A card with no picture of its own (made by hand, or from an mncb CSV before\n  the game's cards were in) shows the same card's from another printing.\n  None in mncb? It's looked up by name (Magic on Scryfall, Pok\u00e9mon on\n  TCGdex, Yu-Gi-Oh! on YGOPRODeck) and kept as the card's own.\n- Usage stats, only if you say yes (mncb asks once, and *Settings > Usage\n  stats* changes it): how much each part of mncb gets used, how long it\n  takes and what goes wrong. Never your cards, prices, files or anything you\n  type. **Show What's Sent** shows exactly what goes, and turning it off\n  forgets it all.\n\n#### Fixed\n\n- Importing the same file twice doubled every card. mncb remembers the files\n  it imported now: the same one again (any name, any folder) only tries the\n  rows that didn't go in the last time. Another file still adds all of its\n  cards. **Add Them Again** adds the same file's cards a second time anyway\n  (two of the same box).\n- Imported cards didn't stack. A row just like a copy you have (same card,\n  place, finish, condition and language, no price paid or notes) adds to it\n  now, the way adding cards by hand does."
+  "changes": "#### Added\n\n- Any command can have any keyboard shortcut: *Edit > Keyboard Shortcuts*\n  (or *Keyboard shortcuts* on the left). Pick one, **Change**, press the new\n  keys. **No Shortcut**, **Back to Default** and **All Back to Default** too.\n- Every binder, deck and box can have a shortcut that goes straight to it:\n  *Places > Keyboard Shortcut...* (or right click it on the left). *Places >\n  Go To* lists them all.\n- Setups for where new cards go: Keep it simple, A binder for each set, Good\n  ones apart, Playing: 4 of each, Selling and Played ones apart. One click\n  makes their places and rules, then change them any way you like.\n- Rules can fit a card's language, condition, name and how many of it you\n  have already (4 sends what's past a playset somewhere else), and several\n  finishes at once.\n- A rule can leave a card where it is, and add a note to it (\"Trade\").\n- Sets, rarities, finishes, languages and conditions in a rule are picked\n  from the game's real ones (as many as you like), or typed.\n- Better pricing: price from the higher or lower of market and the lowest\n  listing, or TCGplayer's middle listing; ask under it (-0.05); a most;\n  foils and holos at a % of their own; LP, MP, HP and DMG copies at a %; never\n  under what you paid.\n- Cheap and pricey cards can have rules of their own (\"Under $1.00: $0.25\n  each\", \"$20.00 or more: 85%\").\n- **Price All** and **Reset to Rules** on the Sell page (Undo puts them back).\n- A rule for where new cards go can price them too (85%, or 4.99).\n- A card with no picture of its own (made by hand, or from an mncb CSV before\n  the game's cards were in) shows the same card's from another printing.\n  None in mncb? It's looked up by name (Magic on Scryfall, Pok\u00e9mon on\n  TCGdex, Yu-Gi-Oh! on YGOPRODeck) and kept as the card's own.\n- Usage stats, only if you say yes (mncb asks once, and *Settings > Usage\n  stats* changes it): how much each part of mncb gets used, how long it\n  takes and what goes wrong. Never your cards, prices, files or anything you\n  type. **Show What's Sent** shows exactly what goes, and turning it off\n  forgets it all.\n\n#### Fixed\n\n- Importing the same file twice doubled every card. mncb remembers the files\n  it imported now: the same one again (any name, any folder) only tries the\n  rows that didn't go in the last time. Another file still adds all of its\n  cards. **Add Them Again** adds the same file's cards a second time anyway\n  (two of the same box).\n- Imported cards didn't stack. A row just like a copy you have (same card,\n  place, finish, condition and language, no price paid or notes) adds to it\n  now, the way adding cards by hand does."
 }

@@ -1,9 +1,9 @@
 {
   "version": "0.1.2",
-  "commit": "4edcf31",
-  "built": "2026-12-06",
-  "built_at": "2026-12-06T19:24:59+00:00",
-  "works_until": "2027-01-05",
+  "commit": "8d44dde",
+  "built": "2026-12-07",
+  "built_at": "2026-12-07T07:28:38+00:00",
+  "works_until": "2027-01-06",
   "days": 30,
   "downloads": [
     {
@@ -11,8 +11,8 @@
       "needs": "64-bit Windows.",
       "file": "MinnesotaCardboard-working-windows.zip",
       "url": "https://github.com/mncardboard/MNCardboard/releases/download/working/MinnesotaCardboard-working-windows.zip",
-      "size": "7.4 MB",
-      "sha256": "88af7b0ce3d58f808d6b883ba210d744a7aef787800eb3221f89f7db6ae1fb92",
+      "size": "7.5 MB",
+      "sha256": "15f621bf58da5e7406e17614369e987e42f0f6e674a316985ffe3d9ff4caaeac",
       "steps": [
         "Unzip it.",
         "Open the `bin` folder and run `mncb.exe`.",
@@ -25,7 +25,7 @@
       "file": "MinnesotaCardboard-working-macos.tar.gz",
       "url": "https://github.com/mncardboard/MNCardboard/releases/download/working/MinnesotaCardboard-working-macos.tar.gz",
       "size": "4.2 MB",
-      "sha256": "7f98d1fc6ef02b5c0b4be7fb803bd91b7aa19edf5e8a5b249211cd3167ef5b10",
+      "sha256": "a571a10d8ed78b38c5ebf3154e34299384d8818f739b25d550f102febefd4824",
       "steps": [
         "Double-click it to unpack it.",
         "Open Terminal in the folder it made and run `xattr -dr com.apple.quarantine . && ./bin/mncb`",
@@ -37,8 +37,8 @@
       "needs": "x86_64 with GTK 3 and glibc 2.39 or newer (Ubuntu 24.04, Fedora 40, Debian 13, etc.).",
       "file": "MinnesotaCardboard-working-linux.tar.gz",
       "url": "https://github.com/mncardboard/MNCardboard/releases/download/working/MinnesotaCardboard-working-linux.tar.gz",
-      "size": "17.4 MB",
-      "sha256": "c38cfc85869cfe914330ddd112a38eda62a78e8a78e7b5caf730762a4efac635",
+      "size": "17.5 MB",
+      "sha256": "e387a47943ebd8b850c2f2d1937b1851110f56ab0aca9871cd84fd04c414faf4",
       "steps": [
         "Unpack it with `tar xf`.",
         "Run `bin/mncb`."
@@ -49,8 +49,8 @@
       "needs": "Android 8.0 or newer, phone or tablet.",
       "file": "MinnesotaCardboard-working-android.apk",
       "url": "https://github.com/mncardboard/MNCardboard/releases/download/working/MinnesotaCardboard-working-android.apk",
-      "size": "9.0 MB",
-      "sha256": "17a2df529f97ec22b5fa03c77620ff507a4b1455e2f6fc98aed314a82a1e525f",
+      "size": "9.1 MB",
+      "sha256": "97ce1d5d7f68145b388a81eb412c3b15b47ded876790c06cacdc18243679049b",
       "steps": [
         "Download it on the phone (open this page there).",
         "Tap the download to open it. If Android asks, let your browser install unknown apps (*Settings*, turn on *Allow from this source*, go back).",

@@ -48,8 +48,17 @@ $3 a month or $24 a year. It comes with selling everywhere
 ## 3. Supporters
 
 {% if site.sponsors_url and site.sponsors_url != "" -%}
-Want to help now? [Sponsor mncb on GitHub]({{ site.sponsors_url }}). Every
-sponsor gets their name in [Credits](/credits/) (if you want).
+Want to help now? [Sponsor mncb on GitHub]({{ site.sponsors_url }}), monthly
+or just once:
+
+- **Supporter, $3 a month:** your name in [Credits](/credits/) and in the
+  app's *Help > Credits* (if you want), and the Sponsor role in
+  [the Discord](https://discord.gg/cP9F5KjWh4).
+- **Big Supporter, $10 a month:** all of that, and your name at the top of
+  Credits.
+
+The first goal is $25 a month. That pays for signing the app, so Windows and
+macOS stop calling it unknown, and for putting it on the App Store.
 {%- else -%}
 Want to help? Sponsoring mncb on GitHub is coming very soon.
 {%- endif %}

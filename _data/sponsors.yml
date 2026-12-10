@@ -1,0 +1,8 @@
+# Sponsors who want their name in Credits (/credits/), added by hand
+# (ops/SPONSORS.md). Big Supporters ($10 a month) go at the top.
+#
+#   big_supporters:
+#     - name: Their Name
+#       url: "https://github.com/their-login"  # optional
+big_supporters: []
+supporters: []

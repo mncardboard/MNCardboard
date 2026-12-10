@@ -28,6 +28,12 @@ be free, with no limits and no ads. Later, **mncb Seller** (selling on every
 store at once, profit, SKUs) will be paid. How mncb pays for itself:
 [How mncb makes money](/money/).
 
+**How can I help?**
+Try it and [report what's wrong]({{ site.report_url }}), tell people about
+it, or [sponsor mncb on GitHub]({{ site.sponsors_url }}) (from $3 a month, or
+once). Sponsors get their name in [Credits](/credits/) and the Sponsor role
+in [the Discord](https://discord.gg/cP9F5KjWh4).
+
 **Is it finished?**
 {% if site.data.release -%}
 Not yet. {{ site.data.release.version }} is the newest release: it's safe for

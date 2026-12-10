@@ -45,9 +45,10 @@ bing_site_verification: ""
 # "Report a problem" in the footer and on the home page (the issue forms).
 report_url: "https://github.com/mncardboard/MNCardboard/issues/new/choose"
 
-# GitHub Sponsors (https://github.com/sponsors/mncardboard once it's
-# approved). Empty: /money/ says it's coming soon.
-sponsors_url: ""
+# GitHub Sponsors: /money/, Credits and the footer link to it. Empty: /money/
+# says it's coming soon and the footer leaves it out. Who's in Credits:
+# _data/sponsors.yml
+sponsors_url: "https://github.com/sponsors/mncardboard"
 
 # The home page's demo clip (and the picture shown before it plays). Leave
 # demo_clip empty and the home page doesn't show the section at all. An MP4

@@ -12,6 +12,28 @@ company or game below. The app has all of this too, under **Help > Credits**,
 with the full license of every library the specific build of the app used to
 view the Credits uses.
 
+## Sponsors
+
+{% assign big_supporters = site.data.sponsors.big_supporters -%}
+{% assign supporters = site.data.sponsors.supporters -%}
+Thank you to everyone who sponsors mncb on
+[GitHub Sponsors]({{ site.sponsors_url | default: "https://github.com/sponsors/mncardboard" }}).
+It pays for signing the app, this site and more time on mncb.
+
+{% if big_supporters.size > 0 -%}
+**Big Supporters:**
+{% for sponsor in big_supporters %}{% if sponsor.url %}[{{ sponsor.name }}]({{ sponsor.url }}){% else %}{{ sponsor.name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}
+
+{% endif -%}
+{% if supporters.size > 0 -%}
+**Supporters:**
+{% for sponsor in supporters %}{% if sponsor.url %}[{{ sponsor.name }}]({{ sponsor.url }}){% else %}{{ sponsor.name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}
+
+{% endif -%}
+{% if big_supporters.size == 0 and supporters.size == 0 -%}
+No one yet. [Be the first]({{ site.sponsors_url | default: "https://github.com/sponsors/mncardboard" }}).
+{%- endif %}
+
 ## Card Data, Pictures and Prices
 
 - **[Scryfall](https://scryfall.com)**: Magic: The Gathering cards, their

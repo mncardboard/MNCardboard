@@ -39,6 +39,9 @@
         <li><a href="{{ '/working-build/' | relative_url }}">The working build (newest code)</a></li>
         <li><a href="{{ '/news/' | relative_url }}#feed-subscribe-title">Follow the news</a></li>
         <li><a href="{{ '/credits/' | relative_url }}">Credits</a></li>
+        {%- if site.sponsors_url and site.sponsors_url != "" %}
+        <li><a href="{{ site.sponsors_url }}">Sponsor mncb</a></li>
+        {%- endif %}
         <li><a href="{{ '/help/usage-stats/' | relative_url }}">Usage stats (what's counted)</a></li>
       </ul>
     </div>

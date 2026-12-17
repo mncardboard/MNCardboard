@@ -1,9 +1,9 @@
 {
   "version": "0.1.2",
-  "commit": "d2b5b5f",
-  "built": "2026-12-10",
-  "built_at": "2026-12-10T19:06:34+00:00",
-  "works_until": "2027-01-09",
+  "commit": "023ce53",
+  "built": "2026-12-17",
+  "built_at": "2026-12-17T22:01:16+00:00",
+  "works_until": "2027-01-16",
   "days": 30,
   "downloads": [
     {
@@ -12,7 +12,7 @@
       "file": "MinnesotaCardboard-working-windows.zip",
       "url": "https://github.com/mncardboard/MNCardboard/releases/download/working/MinnesotaCardboard-working-windows.zip",
       "size": "7.5 MB",
-      "sha256": "e32cc505f0447d3d3d7c32cebb2379775bd0f6377472fdcf99493c22274f692a",
+      "sha256": "746ae4ffe9e07299bd01b54e9aa5ec39534d270c9d46c6f3224c2344c533ed28",
       "steps": [
         "Unzip it.",
         "Open the `bin` folder and run `mncb.exe`.",
@@ -25,7 +25,7 @@
       "file": "MinnesotaCardboard-working-macos.tar.gz",
       "url": "https://github.com/mncardboard/MNCardboard/releases/download/working/MinnesotaCardboard-working-macos.tar.gz",
       "size": "4.2 MB",
-      "sha256": "730e398fa21182925f8e83123d3de1c36c2a369549d8deeab0b8d3883664a7cd",
+      "sha256": "8c521eccb8d08708f8403500eae343937f5bf029d546f378d038ceebab356112",
       "steps": [
         "Double-click it to unpack it.",
         "Open Terminal in the folder it made and run `xattr -dr com.apple.quarantine . && ./bin/mncb`",
@@ -38,7 +38,7 @@
       "file": "MinnesotaCardboard-working-linux.tar.gz",
       "url": "https://github.com/mncardboard/MNCardboard/releases/download/working/MinnesotaCardboard-working-linux.tar.gz",
       "size": "17.5 MB",
-      "sha256": "897cab9f254617e013232526535ea9f44034a80cc5d39d151657d0d788cb6c36",
+      "sha256": "f50c8e552304a1ceb9570e6d7ee46bfc541ebfb946e302a00e94f97aa389e428",
       "steps": [
         "Unpack it with `tar xf`.",
         "Run `bin/mncb`."
@@ -50,7 +50,7 @@
       "file": "MinnesotaCardboard-working-android.apk",
       "url": "https://github.com/mncardboard/MNCardboard/releases/download/working/MinnesotaCardboard-working-android.apk",
       "size": "9.1 MB",
-      "sha256": "ebbd10103c67000bd3b9ea365fdec15d2600f0d8291c96ac085ad789473dcaa5",
+      "sha256": "5f0f00f4f1fd7769115de02df536e880453b02ae0e287ed0cd89b850090f2294",
       "steps": [
         "Download it on the phone (open this page there).",
         "Tap the download to open it. If Android asks, let your browser install unknown apps (*Settings*, turn on *Allow from this source*, go back).",

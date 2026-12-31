@@ -67,6 +67,7 @@ bundle exec jekyll serve --open-url
 | `_sass/` | One file per part of the site. See `docs/_sass-RULES.md` |
 | `assets/js/` | `copy-button.js` (the Copy buttons on the news and working build pages), `news-tabs.js` (the All, App and Website tabs on the news page), `post-nav.js` (switching the Older/Newer links under a post between all posts, its topic and its authors), `local-dates.js` (dates in the reader's time zone), `theme-button.js` (the light/dark button in the header), `stats.js` (the site's usage stats, only on the real site) and `stats-choice.js` (*Don't Count My Visits* in the footer and on `/help/usage-stats/`) |
 | `admin/` | The post editor at `/admin/` (Decap CMS); settings in `admin/config.yml` |
+| `.pages.yml` | What can be edited at [app.pagescms.org](https://app.pagescms.org): these docs, the help pages and the main pages; not part of the site |
 | `cms-auth/` | The Cloudflare Worker that handles "Sign in with GitHub" for the editor; not part of the site |
 | `stats/` | The Cloudflare Worker (and its D1 database) that keeps the site's and the app's usage stats; not part of the site. See `stats/README.md` |
 | `tsconfig.json`, `package.json` | Type-checking, and `npm run editor` for editing locally; not part of the site |
@@ -215,6 +216,20 @@ Anyone can sign in via GitHub, but **only** accounts that can push to this repo
 can see or change anything. The sign-in lasts until you log out (top right of
 the editor). **Log out** on computers you don't own: the token can push to your
 repos.
+
+## Editing the Docs and Pages (Pages CMS)
+
+This repo's docs (this one too), the help pages and the main pages can be
+edited from any device at [app.pagescms.org](https://app.pagescms.org). Sign
+in with GitHub, or with the email you were invited with. Posts and authors
+stay in [the editor](#the-editor-admin).
+
+There's no second copy. It opens the file from GitHub, and **Save** commits it
+to `main`. Saving one of the site's pages also publishes it. Pull before you
+work on the files locally.
+
+`.pages.yml` lists what shows up there. New files in `help/` show up by
+themselves. Anything else has to be added to it.
 
 ## Usage Stats
 

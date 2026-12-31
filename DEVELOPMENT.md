@@ -227,12 +227,6 @@ What's counted is on `/help/usage-stats/` (`help/usage-stats.md`), and it
 has to stay true: counting something new means saying so there first. What
 the Worker keeps, and queries for looking at it: `stats/README.md`.
 
-## JavaScript `<script>` tags
-
-JavaScript scripts are loaded with plain `<script>` tags, meaning they share
-global variables (two scripts can't both have a top-level `const` with the same
-name).
-
 ## Type-checking the scripts
 
 The scripts are plain JavaScript with types in JSDoc comments (`@param`,

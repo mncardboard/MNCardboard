@@ -1,0 +1,124 @@
+# Settings for editing the docs at https://app.pagescms.org
+# (posts and authors are edited at /admin/)
+
+settings:
+  commit:
+    identity: user
+    templates:
+      update: 'Update {filename}'
+
+content:
+  - name: repo
+    label: Repo docs
+    type: group
+    items:
+      - name: readme
+        label: Readme
+        type: file
+        path: README.md
+        format: code
+        operations:
+          delete: false
+
+      - name: development
+        label: Working on the site
+        type: file
+        path: DEVELOPMENT.md
+        format: code
+        operations:
+          delete: false
+
+      - name: contributing
+        label: Helping out
+        type: file
+        path: CONTRIBUTING.md
+        format: code
+        operations:
+          delete: false
+
+      - name: security
+        label: Security
+        type: file
+        path: SECURITY.md
+        format: code
+        operations:
+          delete: false
+
+      - name: support
+        label: Getting help
+        type: file
+        path: SUPPORT.md
+        format: code
+        operations:
+          delete: false
+
+      - name: conduct
+        label: Code of conduct
+        type: file
+        path: CODE_OF_CONDUCT.md
+        format: code
+        operations:
+          delete: false
+
+      - name: stats
+        label: Usage stats Worker
+        type: file
+        path: stats/README.md
+        format: code
+        operations:
+          delete: false
+
+  - name: help
+    label: Help pages
+    type: collection
+    path: help
+    subfolders: false
+    format: code
+    operations:
+      create: false
+      rename: false
+      delete: false
+
+  - name: pages
+    label: Site pages
+    type: group
+    items:
+      - name: home
+        label: Home
+        type: file
+        path: index.md
+        format: code
+        operations:
+          delete: false
+
+      - name: features
+        label: What it does
+        type: file
+        path: features.md
+        format: code
+        operations:
+          delete: false
+
+      - name: roadmap
+        label: Roadmap
+        type: file
+        path: roadmap.md
+        format: code
+        operations:
+          delete: false
+
+      - name: money
+        label: How mncb makes money
+        type: file
+        path: money.md
+        format: code
+        operations:
+          delete: false
+
+      - name: credits
+        label: Credits
+        type: file
+        path: credits.md
+        format: code
+        operations:
+          delete: false

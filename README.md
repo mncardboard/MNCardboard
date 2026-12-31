@@ -1,26 +1,9 @@
-*Public (MIT)* **[`QCDX`](https://github.com/cooldood155/QCDX) Repository Badges (tool used to build MinnesotaCardboard):**
-
-[![ci](https://github.com/cooldood155/QCDX/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/cooldood155/QCDX/actions/workflows/ci.yml)
-[![release](https://github.com/cooldood155/QCDX/actions/workflows/release.yml/badge.svg)](https://github.com/cooldood155/QCDX/actions/workflows/release.yml)
-[![template-sync](https://github.com/cooldood155/QCDX/actions/workflows/template-sync.yml/badge.svg?branch=main)](https://github.com/cooldood155/QCDX/actions/workflows/template-sync.yml)
-
-*Private* **[`MinnesotaCardboard`](https://github.com/cooldood155/MinnesotaCardboard) Repository Badges:**
-
-[![catalog](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/catalog.yml/badge.svg)](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/catalog.yml)
-[![update-site](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/update-site.yml/badge.svg?branch=main)](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/update-site.yml)
-[![app-updates](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/app-updates.yml/badge.svg?branch=main)](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/app-updates.yml)
-[![verify](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/verify.yml)
-[![phones](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/phones.yml/badge.svg)](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/phones.yml)
-[![working-build](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/working-build.yml/badge.svg)](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/working-build.yml)
-
-**MNCardboard (current) Repository Badges:**
-
-[![Deploy site](https://github.com/mncardboard/MNCardboard/actions/workflows/jekyll-gh-pages.yml/badge.svg?branch=main)](https://github.com/mncardboard/MNCardboard/actions/workflows/jekyll-gh-pages.yml)
-
 # MNCardboard
 
+*[Badges](#badges) are on the bottom of this page.*
+
 The source for [mncardboard.com](https://mncardboard.com), the website for
-Minnesota Cardboard (**MNCB**): an inventory app for trading card collections
+Minnesota Cardboard (**MNCB**) which is an inventory app for trading card collections
 (Magic: The Gathering, Pokémon and more), in development for Windows, macOS and
 Linux.
 
@@ -28,8 +11,35 @@ Linux.
   users, while power users *may need* the app to unlock MNCB's full
   potential.
 
-Every issue (the app's and the site's) and what's being worked on:
-[the project board](https://github.com/orgs/mncardboard/projects/1).
+Every issue (the app's and the site's) and what's being worked on can be found
+on [our project board](https://github.com/orgs/mncardboard/projects/1).
+
+---
+
+### Table of Contents
+
+- [MNCardboard](#mncardboard)
+    - [Table of Contents](#table-of-contents)
+    - [Docs](#docs)
+  - [What the Site Is Currently Capable Of](#what-the-site-is-currently-capable-of)
+  - [What the Site Is Planned to Do](#what-the-site-is-planned-to-do)
+  - [Badges](#badges)
+
+### Docs
+
+| Doc | What it's for |
+| :-- | :-- |
+| [Running the site](docs/Running.md) | Running it on your own computer, and type-checking the scripts. |
+| [Files](docs/Files.md) | What every file and folder is for. |
+| [Posts](docs/Posts.md) | Writing, updating and archiving posts. |
+| [Authors](docs/Authors.md) | Becoming an author, and adding one. |
+| [Editor](docs/Editor.md) | How `/admin/` works, using it locally, and setting up its sign-in. |
+| [Styles](docs/Styles.md) | Rules for the stylesheets. |
+| [Usage stats](stats/README.md) | What's counted, and how to look at it. |
+| [Contributing](CONTRIBUTING.md) | How to help, and what happens to an issue. |
+| [Security](SECURITY.md) | Reporting a security problem. |
+| [Support](SUPPORT.md) | Where to get help with the app or site. |
+| [Code of conduct](CODE_OF_CONDUCT.md) | How everyone here treats each other. |
 
 ## What the Site Is Currently Capable Of
 
@@ -62,9 +72,9 @@ every save from the editor.
 **Note:** Your entire inventory (all cards MNCB is aware you personally own) is
 also referred to as a **collection**. However, you can still create custom
 collections, which may consist of cards within *your collection* (inventory) or
-from any of the supported card games' entire card collections.
+from any of the supported card games' entire card collections (cards you don't own).
 
-Most of what the app does, just hosted and running in a browser:
+**Most of what the app does, just hosted and running in a browser:**
 
 - **Add cards** from a photo, by picking them from the list of every card, or
   by importing the pictures or collection you already have.
@@ -75,19 +85,40 @@ Most of what the app does, just hosted and running in a browser:
 - **Search** cards however you need, by almost anything about them (*want to
   find cards with skeletons in the art? Or Magic: The Gathering creatures with
   flying that are black and red, with mana value 2 to 5, costing between $4 and
-  $10 on average (*any print*: [Rakdos, Lord of Riots])?*).
+  $10 on average (*most prints*: [Rakdos, Lord of Riots])?*).
 - **Build decks** from your collection, or from any card from any of our
   supported card games.
+- **Fill out binders:** pick a set and see it laid out like a real binder, with
+  the cards you have in their spots and the ones you're missing left empty. See
+  how close you are to completing it (or the *master set*, with every version of
+  each card), what the rest would cost, and how you could pull them yourself.
 - **Build custom collections:** share them, collect all the cards for the
   collection, compare different collection prices to get the best deal, and
   more.
-- **Share** cards, decks, or whole collections with a link.
+- **Share** cards, decks, sets/binders, or whole collections with a link.
 - **Sell** cards on the sites that let apps like MNCB list for you (the home
   page says what each one allows right now). View and manage all of your
   ongoing and past sales in one place!
 
-## Working on the Site
+## Badges
 
-Writing update posts and working on the site: [DEVELOPMENT.md](DEVELOPMENT.md).
+*Public (MIT)* **[`QCDX`](https://github.com/cooldood155/QCDX) Repository Badges (tool used to build MinnesotaCardboard):**
+
+[![ci](https://github.com/cooldood155/QCDX/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/cooldood155/QCDX/actions/workflows/ci.yml)
+[![release](https://github.com/cooldood155/QCDX/actions/workflows/release.yml/badge.svg)](https://github.com/cooldood155/QCDX/actions/workflows/release.yml)
+[![template-sync](https://github.com/cooldood155/QCDX/actions/workflows/template-sync.yml/badge.svg?branch=main)](https://github.com/cooldood155/QCDX/actions/workflows/template-sync.yml)
+
+*Private* **[`MinnesotaCardboard`](https://github.com/cooldood155/MinnesotaCardboard) Repository Badges:**
+
+[![catalog](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/catalog.yml/badge.svg)](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/catalog.yml)
+[![update-site](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/update-site.yml/badge.svg?branch=main)](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/update-site.yml)
+[![app-updates](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/app-updates.yml/badge.svg?branch=main)](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/app-updates.yml)
+[![verify](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/verify.yml)
+[![phones](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/phones.yml/badge.svg)](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/phones.yml)
+[![working-build](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/working-build.yml/badge.svg)](https://github.com/cooldood155/MinnesotaCardboard/actions/workflows/working-build.yml)
+
+**MNCardboard (current) Repository Badges:**
+
+[![Deploy site](https://github.com/mncardboard/MNCardboard/actions/workflows/jekyll-gh-pages.yml/badge.svg?branch=main)](https://github.com/mncardboard/MNCardboard/actions/workflows/jekyll-gh-pages.yml)
 
 [Rakdos, Lord of Riots]: https://scryfall.com/card/cmr/532/rakdos-lord-of-riots

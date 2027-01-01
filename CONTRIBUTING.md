@@ -47,6 +47,6 @@ Cards being lost, or the app broken for everyone, doesn't wait for Sunday.
 
 The app's code is private and isn't taking pull requests. The site's code
 (this repo) is public. Want to help with it? Email me first, so we don't
-both build the same thing. Working on the site: [DEVELOPMENT.md](DEVELOPMENT.md).
+both build the same thing. Working on the site: [README.md](README.md#docs).
 
 Everything here follows the [Code of Conduct](CODE_OF_CONDUCT.md).

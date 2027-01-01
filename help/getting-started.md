@@ -20,7 +20,9 @@ system, and what to do about the warning.
 > **Note:** The warning is because the app isn't signed yet. On Windows it's *More
 > info > Run anyway*. On a Mac the page says how to let it open.
 
-On a phone: not yet. The Android and iPhone apps don't work yet.
+On an Android phone, there's an early test in the
+[working build](/working-build/). It's rough, and it isn't on Google Play yet.
+iPhone comes later.
 
 ## 2. Get the cards to pick from
 

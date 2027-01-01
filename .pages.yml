@@ -20,12 +20,15 @@ content:
         operations:
           delete: false
 
-      - name: development
+      - name: docs
         label: Working on the site
-        type: file
-        path: DEVELOPMENT.md
+        type: collection
+        path: docs
+        subfolders: false
         format: code
         operations:
+          create: false
+          rename: false
           delete: false
 
       - name: contributing

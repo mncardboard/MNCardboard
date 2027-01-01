@@ -58,12 +58,22 @@ Find what you're seeing. Not here? [Report it](#report-a-problem).
 
 ## Your collection
 
-**Putting a backup back:** close mncb, then copy the backup over
-`collection.db` (and its `extras` file over `extras.db`). *Import & export >
-Show the Folder* opens the folder.
+### Putting a backup back
 
-**After an upgrade something's missing:** the old file is still there, next
-to it: `collection.db.v<old version>.bak`. Report it before doing anything
+1. Open your collection's folder with *Import & export > Show the Folder*,
+   then close mncb.
+2. Move `collection.db`, `extras.db` and every file that starts with those
+   names (like `collection.db-wal`) to another folder. Keep them until you
+   know the backup worked. After a crash, one left behind can undo the backup
+   or break it.
+3. Copy the backup in and name it `collection.db`. Copy its `extras` file in
+   and name it `extras.db`.
+4. Open mncb and check that your cards are there.
+
+### Something's missing after an upgrade
+
+The old file is still there, next to `collection.db`:
+`collection.db.v<old version>.bak`. Report it before doing anything
 else.
 
 ## The log

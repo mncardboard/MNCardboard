@@ -326,8 +326,8 @@ Your collection is in `collection.db` (and `extras.db` next to it):
 - **Linux:** `~/.local/share/mncb/`
 - **macOS:** `~/Library/Application Support/mncb/`
 
-To use a backup, close the app and copy it over `collection.db` (and its
-`extras` file over `extras.db`).
+To use a backup, follow
+[Putting a backup back](/help/troubleshooting/#putting-a-backup-back).
 
 ## Settings
 
@@ -355,8 +355,9 @@ this computer.
 
 ## Phones
 
-mncb for Android and iPhone is coming, with the same collection, adding,
-scanning (with the camera) and selling. It doesn't work yet.
+There's an early test for Android in the [working build](/working-build/),
+with adding, scanning (with the camera), selling and its own collection. It's
+rough, and it isn't on Google Play yet. iPhone comes later.
 
 ## Test builds
 

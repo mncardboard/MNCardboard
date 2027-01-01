@@ -19,8 +19,9 @@ Magic: The Gathering, Pokémon, One Piece Card Game and Yu-Gi-Oh!. More
 later.
 
 **Which computers and phones?**
-Windows, macOS and Linux. Android and iPhone/iPad are coming: I'm working
-on them, but they don't work yet.
+Windows, macOS and Linux. There's an early test for Android in the
+[working build](/working-build/) (it's rough, and it isn't on Google Play
+yet). iPhone and iPad come later.
 
 **Is it free?**
 Yes. Adding, scanning, keeping track, prices, backups and exports will always
@@ -68,8 +69,9 @@ Deckbox, TCGplayer, Dragon Shield), or a plain CSV for a spreadsheet.
 Yes. Export a CSV from that app, then *Import & export > Another app's CSV*.
 
 **How do I move it to a new computer?**
-*Back Up...* on one, then copy the backup over. (Phones too, once the phone
-apps work.)
+*Back Up...* on the old one, then
+[put the backup back](/help/troubleshooting/#putting-a-backup-back) on the
+new one. On Android, it's *Use a Backup...* instead.
 
 **I deleted something by mistake.**
 *Edit > Undo* (Ctrl+Z), or the **Undo** button on the message. It goes back

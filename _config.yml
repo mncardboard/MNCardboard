@@ -103,7 +103,7 @@ defaults:
 # Files in the repo NOT part of the site.
 exclude:
   - README.md
-  - DEVELOPMENT.md
+  - docs
   - SECURITY.md
   - CODE_OF_CONDUCT.md
   - SUPPORT.md

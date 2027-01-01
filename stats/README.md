@@ -1,10 +1,15 @@
-# stats/
+# Usage Stats
 
 The usage stats Worker for mncardboard.com and the app: a Cloudflare Worker
 with a D1 database. Not part of the site (`_config.yml` excludes it). What
-it keeps is exactly what [the usage stats page]
-(https://mncardboard.com/help/usage-stats/) (`help/usage-stats.md`)
-says.
+it keeps is exactly what
+[the usage stats page](https://mncardboard.com/help/usage-stats/)
+(`help/usage-stats.md`) says, and that has to stay true: counting something
+new means saying so there first.
+
+Every page on the real site (built with `JEKYLL_ENV=production`, like the
+workflow does) loads `assets/js/stats.js`, which sends to this Worker. Running
+the site locally sends nothing. The app sends its own, once its user says yes.
 
 | Path | What it is |
 | :-- | :-- |
@@ -45,17 +50,39 @@ card, a file, an error's message or anything typed.
 
 ## Looking at it
 
-The analytics page (one of the private dev pages) shows all of this. By
-hand:
+| Number | What it can say |
+| :-- | :-- |
+| Views, downloads, links, errors | How many there were |
+| Visitors | How many people there were **in one day**, about. Two people with the same internet and browser count as one, and one person on a phone and a computer counts as two |
+| Installs | How many computers and phones sent a report **in one month** |
+
+People with an ad blocker, *Do Not Track*, *Global Privacy Control* or
+scripts off aren't counted, and neither is anyone who didn't turn the app's
+stats on. Only GitHub's own download counts have everyone in them.
+
+Visitors never get added up over more than a day: someone who comes back the
+next day can't be told apart from someone new. For a week or a month, it's the
+average day.
+
+There's an analytics page for this (one of the private dev pages). By hand:
 
 ```sql
--- Views and visitors a day (a visitor is one person for one day)
+-- Views and visitors, day by day
 SELECT day, count(*) AS views, count(DISTINCT visitor) AS visitors
 FROM views GROUP BY day ORDER BY day DESC LIMIT 30;
 
--- The pages, the last 30 days
-SELECT path, count(*) AS views, count(DISTINCT day || visitor) AS visitors,
-       round(avg(seconds)) AS seconds, round(avg(scrolled)) AS scrolled
+-- The average day, each week (today isn't over, it's left out)
+SELECT min(day) AS week_from, round(avg(views), 1) AS views_a_day,
+       round(avg(visitors), 1) AS visitors_a_day
+FROM (SELECT day, count(*) AS views, count(DISTINCT visitor) AS visitors
+      FROM views WHERE day < date('now') GROUP BY day)
+GROUP BY strftime('%Y-%W', day) ORDER BY week_from DESC LIMIT 12;
+
+-- The pages, the last 30 days (a view that never said how long it was has 0
+-- seconds, those are left out of the averages)
+SELECT path, count(*) AS views,
+       round(avg(CASE WHEN seconds > 0 THEN seconds END)) AS seconds,
+       round(avg(CASE WHEN seconds > 0 THEN scrolled END)) AS scrolled
 FROM views WHERE day >= date('now', '-30 days')
 GROUP BY path ORDER BY views DESC LIMIT 20;
 
@@ -65,13 +92,15 @@ FROM views WHERE day >= date('now', '-30 days')
 GROUP BY device, system, browser ORDER BY views DESC;
 
 -- Downloads from the site, and GitHub's own counts (everyone's)
-SELECT what, count(*) AS clicks, count(DISTINCT day || visitor) AS people
+SELECT what, count(*) AS clicks
 FROM events WHERE kind = 'download' GROUP BY what ORDER BY clicks DESC;
-SELECT tag, file, max(count) AS downloads
-FROM release_downloads GROUP BY asset ORDER BY tag, downloads DESC;
+SELECT tag, file, sum(most) AS downloads
+FROM (SELECT tag, file, max(count) AS most
+      FROM release_downloads GROUP BY asset)
+GROUP BY tag, file ORDER BY tag, downloads DESC;
 
--- Apps a month (an install is one computer for one month)
-SELECT substr(day, 1, 7) AS month, app, count(DISTINCT install) AS installs,
+-- Installs a month
+SELECT substr(until, 1, 7) AS month, app, count(DISTINCT install) AS installs,
        count(*) AS reports
 FROM app_reports GROUP BY month, app ORDER BY month DESC;
 

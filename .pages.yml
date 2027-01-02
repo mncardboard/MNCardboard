@@ -1,5 +1,8 @@
 # Settings for editing the docs at https://app.pagescms.org
 # (posts and authors are edited at /admin/)
+#
+# delimiters: '' stops an empty front matter block being added to the repo docs.
+# Help and site pages stay as code, the visual editor breaks their Liquid and HTML.
 
 settings:
   commit:
@@ -16,7 +19,11 @@ content:
         label: Readme
         type: file
         path: README.md
-        format: code
+        delimiters: ''
+        fields:
+          - name: body
+            label: Readme
+            type: rich-text
         operations:
           delete: false
 
@@ -25,7 +32,14 @@ content:
         type: collection
         path: docs
         subfolders: false
-        format: code
+        delimiters: ''
+        fields:
+          - name: body
+            label: Page
+            type: rich-text
+        view:
+          fields: [name]
+          primary: name
         operations:
           create: false
           rename: false
@@ -35,7 +49,11 @@ content:
         label: Helping out
         type: file
         path: CONTRIBUTING.md
-        format: code
+        delimiters: ''
+        fields:
+          - name: body
+            label: Helping out
+            type: rich-text
         operations:
           delete: false
 
@@ -43,7 +61,11 @@ content:
         label: Security
         type: file
         path: SECURITY.md
-        format: code
+        delimiters: ''
+        fields:
+          - name: body
+            label: Security
+            type: rich-text
         operations:
           delete: false
 
@@ -51,7 +73,11 @@ content:
         label: Getting help
         type: file
         path: SUPPORT.md
-        format: code
+        delimiters: ''
+        fields:
+          - name: body
+            label: Getting help
+            type: rich-text
         operations:
           delete: false
 
@@ -59,7 +85,11 @@ content:
         label: Code of conduct
         type: file
         path: CODE_OF_CONDUCT.md
-        format: code
+        delimiters: ''
+        fields:
+          - name: body
+            label: Code of conduct
+            type: rich-text
         operations:
           delete: false
 
@@ -67,7 +97,11 @@ content:
         label: Usage stats Worker
         type: file
         path: stats/README.md
-        format: code
+        delimiters: ''
+        fields:
+          - name: body
+            label: Usage stats Worker
+            type: rich-text
         operations:
           delete: false
 

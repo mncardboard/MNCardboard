@@ -108,7 +108,8 @@ Test builds stop 30 days after they're built. Get the newest one from
 [mncardboard.com/try](https://mncardboard.com/try/).
 
 **Will a test build touch my real collection?**
-No. It keeps its own in a `test-build` folder.
+No. It keeps its own in a `test-build` folder. (The Android app is the exception:
+it only has one collection, and newer ones keep using it.)
 
 **What's the working build?**
 The newest code, after every change, that builds and passes its tests on

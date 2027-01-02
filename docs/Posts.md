@@ -1,8 +1,8 @@
 # Posts
 
-News posts are written in [the editor](Editor.md), or added as a file in `_posts/` with the naming format `YYYY-MM-DD-title.md`. Either way, the site publishes them once it reaches the repositories `main` branch.
+News posts are written in [the editor](Editor.md), or added as a file in `_posts/` with the naming format `YYYY-MM-DD-title.md`. Either way, the site publishes them once it reaches the repository's `main` branch.
 
-A new post gets shared ocross our socials (that allow this) automatically, usually within minutes. Setting `social: false` (**Share on socials** in the editor) will **not share** the post to socials.
+A new post gets shared across our socials (that allow this) automatically, usually within minutes. Setting `social: false` (**Share on socials** in the editor) will **not share** the post to socials.
 
 **Posts made from the app's repo** are in `_posts/mncb-app/` and `_posts/mncb/`. Anything changed in those two folders here will be reset/lost when the app repo updates/adds a post again. **Don't edit the app posts here**.
 

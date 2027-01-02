@@ -18,7 +18,10 @@ and telling me what's wrong and what's missing. That's what makes it good.
 | **working build** | the newest code (fixes land here first), more bugs | [mncardboard.com/working-build](https://mncardboard.com/working-build/) |
 
 Both keep their own collection (a `test-build` folder) and stop working 30
-days after they're built. Neither touches anything else on your computer.
+days after they're built. Neither touches a real collection on your computer.
+
+The Android one is different. It doesn't stop working, and a newer one installs
+over it and keeps your cards.
 
 > **Careful:** Back up (*Import & export > Back Up...*) before you get a new build, and
 > keep your backups. A test build can have bugs that lose cards.
@@ -67,8 +70,9 @@ there, add to that issue instead.
 2. What happened (copy any message word for word).
 3. What should have happened.
 4. The version (*Help > About*) and your system.
-5. **`mncb.log`**, right after it happens: it starts over every time the app
-   opens ([where it is](/help/troubleshooting/#the-log)).
+5. **`mncb.log`**, right after it happens. It starts over every time the app
+   opens, and `mncb.old.log` has the time before
+   ([where they are](/help/troubleshooting/#the-log)).
 6. A screenshot, or the file you imported, if it helps.
 
 **An idea:** what you want it to do, why (what you do now without it), and

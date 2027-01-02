@@ -7,3 +7,19 @@ _site/
 
 # Installed via `npm install`
 node_modules/
+
+# Secrets and databases
+.env
+.env.*
+.dev.vars
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.mobileprovision
+*.db
+*.db-wal
+*.db-shm
+stats-backup*.sql

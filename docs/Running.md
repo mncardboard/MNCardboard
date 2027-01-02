@@ -1,6 +1,6 @@
 # Running the Site
 
-Running the site locally requries [Ruby](https://www.ruby-lang.org) with Bundler. Type-checking the scripts need [Node.js](https://nodejs.org).
+Running the site locally requires [Ruby](https://www.ruby-lang.org) with Bundler. Type-checking the scripts needs [Node.js](https://nodejs.org).
 
 ```sh
 bundle install
@@ -21,7 +21,7 @@ bundle exec jekyll serve --open-url
 
 `bundle exec jekyll serve` is used to build and serve the site locally on your system.
 
-`exec` uses the project's current bundle (the project's gems in `Gemfile.lock` rather than your system's installed gems). `jekyll serve` builds the site, with the compiled output being placed into a `_site/` directory, starts a local web server (usually at `http://localhost:4000`), and watches for file changes, automatically rebuilding the site in the background (requiring you to refresh the page to see changes).
+`exec` uses the project's current bundle (the project's gems in `Gemfile.lock` rather than your system's installed gems). `jekyll serve` builds the site into a `_site/` directory and starts a local web server (usually at `http://localhost:4000`). It also watches for file changes and automatically rebuilds the site in the background. You have to refresh the page to see the changes.
 
 | Option | What it does |
 | :-- | :-- |

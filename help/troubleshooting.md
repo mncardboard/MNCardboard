@@ -78,9 +78,11 @@ else.
 
 ## The log
 
-`mncb.log` has everything the app did. It starts over every time mncb opens,
-so get it **right after** something goes wrong, before opening the app
-again.
+`mncb.log` has everything the app did. It starts over every time mncb opens. The
+one from the time before is kept next to it, as `mncb.old.log`.
+
+Get `mncb.log` **right after** something goes wrong. If mncb was already opened
+again since, `mncb.old.log` is the one to send. Older than that, it's gone.
 
 | System | Where |
 | :-- | :-- |

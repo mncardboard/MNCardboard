@@ -14,7 +14,7 @@ Email [evanreumann@mncardboard.com](mailto:evanreumann@mncardboard.com) with
 - the version (*Help > About*), the system, and test build or not
 
 You'll get an answer within **3 days** saying I read it and how I plan to
-fix the issue. I maintain mncb  myself, so a fix can take longer than that,
+fix the issue. I maintain mncb myself. A fix can take longer than that,
 but you'll hear from me how it's going at least once a week until it's
 fixed. Please don't tell anyone else about it until there's a fix out (or 90
 days have gone by, whichever comes first). You'll be named in the fix's
@@ -32,11 +32,13 @@ changelog line only if you want to be.
 | usage stats | the worker and database that keep them (`stats/`), and what the app and site send to it |
 | the workflows | anything that could get a secret (like `MNCB_SITE_PAT`) out of CI, or change what's published |
 
-Good examples: a CSV, backup or catalog zip that writes outside mncb's
-folders, runs code or crashes the app; a collection file that does
-something it shouldn't when it's opened; a way to get into the site's editor
-without being one of its authors; a test build that touches a real
-collection.
+Good examples:
+
+- a CSV, backup or catalog zip that writes outside mncb's folders, runs code or
+  crashes the app
+- a collection file that does something it shouldn't when it's opened
+- a way to get into the site's editor without being one of its authors
+- a test build that touches a real collection
 
 ## What isn't
 
@@ -49,9 +51,9 @@ These are known:
 - Anyone can take the app apart. Nothing in it is secret (no keys, no
   tokens).
 
-Not known: problems on the sites mncb links to or gets cards from (Scryfall,
-TCGplayer, TCGCSV, eBay, Cardmarket, PriceCharting). Tell them about it by
-following their reporting procedure(s).
+Problems on the sites mncb links to or gets cards and pictures from (Scryfall,
+TCGplayer, TCGCSV, TCGdex, YGOPRODeck, eBay, Cardmarket, PriceCharting) aren't
+covered either. Tell them about it by following their reporting procedure(s).
 
 ## Supported versions
 
@@ -72,9 +74,9 @@ The working build always has the newest fixes. Anything older needs to be update
 - **Everything else is a download** (HTTPS): the card catalogs and card
   pictures. The sites they come from can see which ones get asked for.
 - **Files are checked before they're trusted.** Every collection, extras and
-  scan index file has its own `application_id`, a newer one is refused, and
-  the zip unpacker skips any name with `..`, a drive or a leading slash and
-  checks every file's CRC-32.
+  scan index file has its own `application_id`, and a newer one is refused. The
+  zip unpacker skips any name with `..`, a drive or a leading slash, and checks
+  every file's CRC-32.
 - **Test builds can't touch a real collection.** They keep their own in a
   `test-build` folder.
 - **Builds come from GitHub (CI).** Release and test builds are

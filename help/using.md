@@ -50,11 +50,11 @@ export**.
 **Collection** shows your cards: all of them, or what's in the place picked
 on the left.
 
-- **Middle:** the cards. Type in the search box to find a card by name or
-  set, click a column header to sort by it (*Added* puts the newest first),
-  right click the column headers to hide a column or show one (*Rarity*,
-  *Paid*, *Game*, *Notes*). Widths, order and sort stay that way. In *Your
-  collection*, the same card in more than one place is one row.
+- **Middle:** the cards. Type in the search box to find a card by name or set.
+  Click a column header to sort by it (*Added* puts the newest first). Right
+  click the column headers to hide a column or show one (*Rarity*, *Paid*,
+  *Game*, *Notes*). Widths, order and sort stay that way. In *Your collection*,
+  the same card in more than one place is one row.
 - **Right:** the card you picked. Its picture (click it to see it full
   screen, then scroll or pinch to zoom in and drag to move around), then two
   tabs: **Prices**
@@ -121,12 +121,22 @@ Every picture gets a row, with what it found:
 Click a row to see your picture next to the card it found. Not that one? Pick
 the right one under *Not that one?*, with how alike each one is.
 
+**Scanned the backs too?** They're spotted by themselves, and each one goes with
+its front. Click a row to see both. It works with a front then its back, every
+front then every back (check **Backs in the other order** if the first back is the
+last card's), or file names like `card1_front.jpg` and `card1_back.jpg`. **It's a
+Back** or **It's a Front** fixes one it got wrong.
+
 At the bottom, pick the finish (*Plain* or *Shiny*), condition, language and
 where they go, then **Add Checked Cards**. Untick a row to leave it out.
 
 **Add sure ones by themselves** adds a picture it's sure of right away, where
 *Put in* says (*Where my rules say* sorts it by your rules). With a watched
 folder, cards go in as your scanner or sorter saves them.
+
+A card you scanned shows your own pictures of it. mncb keeps a copy of them next to
+your collection. *Settings > Your pictures* turns that off to save space, and then
+it uses your files where they are.
 
 Learning says how long it has left (it gets 4 pictures at a time). When it's
 done, pictures it didn't know are looked at again. The first time you open
@@ -211,12 +221,13 @@ rule fits goes in* is for the rest.
 
 **Sell** has what you're selling, what it's asking, and what sold.
 
-**What it asks.** A rule prices everything: a share of the market price, of
-TCGplayer's lowest or middle listing, or of the higher or lower of market and
-the lowest listing, plus some (or minus some: -0.05 asks 5 cents under),
-rounded (to end in .99, to the quarter, to whole dollars, ...), never under a
-minimum and never over a most. For example "90% of market, + $0.10, ends in
-.99, at least $0.25". Change the rule and every price changes with it.
+**What it asks.** A rule prices everything. It starts with a share of the market
+price, of TCGplayer's lowest or middle listing, or of the higher or lower of
+market and the lowest listing. Then it adds some (or takes some off: -0.05 asks
+5 cents under) and rounds it (to end in .99, to the quarter, to whole dollars,
+...). It's never under your minimum and never over your most. For example "90%
+of market, + $0.10, ends in .99, at least $0.25". Change the rule and every
+price changes with it.
 
 Under it:
 
@@ -254,9 +265,9 @@ back.
 - *View > Prices in US Dollars / Euros* (or *Settings*): TCGplayer in US
   dollars, Cardmarket in euros
 - **Look It Up** (right side) opens your copy of the card on TCGplayer, eBay
-  (for sale or sold), PriceCharting, Cardmarket or Scryfall in your browser,
-  already filtered to its finish (foil, holo, 1st edition, ...), condition and
-  language wherever the site can do that.
+  (for sale or sold), PriceCharting, Cardmarket or Scryfall in your browser.
+  It's already filtered to its finish (foil, holo, 1st edition, ...), condition
+  and language wherever the site can do that.
 
 Prices are TCGplayer's market price (what the card has actually been selling
 for), Near Mint. Magic also has Cardmarket prices in euros. Nothing sold
@@ -266,10 +277,10 @@ lowest, or the highest). So a card always has a price as long as it ever
 sold or somebody's selling one.
 
 The **Prices** tab shows every price there is for your card, like TCGplayer's
-seller page: your copy's price, where it came from, its lowest, middle and
-highest listing on TCGplayer right now, what each condition goes for, how
-much it moved in the last 3 months and when it last sold. Your copy's
-condition is in **red**.
+seller page. It has your copy's price and where it came from, and its lowest,
+middle and highest listing on TCGplayer as of the last update. It also has what
+each condition goes for, how much it moved in the last 3 months and when it last
+sold. Your copy's condition is in **red**.
 
 A copy from before mncb knew a card's finishes can be in one it doesn't come
 in (its Finish says "not one it has"). It has no price, the tab says so and
@@ -314,6 +325,8 @@ On **Import & export**:
 
 - **Back Up...** saves a copy of the whole collection (`mncb backup.db`), and
   your sales, asking prices and rules next to it (`mncb backup extras.db`).
+  Your own pictures of your cards **aren't** in it. Those are in the `pictures`
+  folder next to your collection, and copying that folder saves them.
 - **Export...** saves it as a CSV file (open it in Excel, Google Sheets,
   etc.). *For* another app (Moxfield, ManaBox, Deckbox, TCGplayer, Dragon
   Shield) saves the cards it has, the way it reads them. *Keep it up to date*
@@ -331,13 +344,13 @@ To use a backup, follow
 
 ## Settings
 
-*Settings* (Ctrl+,): how it looks (like the system, light or dark), which
-prices it shows, whether it shows the cards you want, and where new cards go.
-A new look shows right away. Windows can't change a window's look once it's
-open, so there mncb saves everything, closes and opens again by itself where
-it was. In the middle of something (an update, an import, pictures on the
-Scan page that aren't added), it says what it's waiting for and starts again
-by itself when that's done (*Start Again Now* doesn't wait).
+*Settings* (Ctrl+,): how it looks (like the system, light or dark), which prices
+it shows, whether it shows the cards you want, and where new cards go. A new
+look shows right away. Windows can't change a window's look once it's open, so
+there mncb saves everything, closes and opens again by itself where it was. In
+the middle of something (an update, an import, pictures on the Scan page that
+aren't added), it says what it's waiting for. It starts again by itself when
+that's done (*Start Again Now* doesn't wait).
 
 Every table's columns can be hidden: right click the column headers. *View >
 Reset Layout* shows them all again and puts the side bar and the card panel

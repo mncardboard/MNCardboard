@@ -73,6 +73,6 @@ body:
       label: Anything else?
       description: |
         Screenshots, or the CSV you imported (drag it in here).
-        mncb.log helps a lot too: it's in mncb's logs folder and starts over every time the app opens, so grab it right after it happens.
+        mncb.log helps a lot too: it's in mncb's logs folder. It starts over every time the app opens, and mncb.old.log has the time before.
     validations:
       required: false

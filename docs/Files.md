@@ -64,7 +64,7 @@ Files that aren't part of the site go under `exclude:` in `_config.yml`, or they
 
 | Folder or file | What it's for |
 | :-- | :-- |
-| `docs/` | These docs |
+| `docs/` | These docs, and `pages-cms-links.user.js`, which makes their links work in Pages CMS |
 | `stats/` | The Cloudflare Worker (and its D1 database) that keeps the site's and the app's usage stats ([Usage stats](../stats/README.md)) |
 | `cms-auth/` | The Cloudflare Worker that handles "Sign in with GitHub" for the editor |
 | `package.json`, `tsconfig.json` | Type-checking, and running the editor locally ([Running the site](Running.md)) |
